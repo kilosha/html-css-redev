@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Noto Sans", sans-serif;
+    background-color: #FAFBFC;
+    color: #292D33;
+}
+
+.features {
+    margin: 200px 0;
+}
+
+.container {
+    max-width: 1470px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.features .container {
+    display: flex;
+}
+
+.feature {
+    padding: 30px 50px;
+    border: 1px solid #EBEBF0;
+    flex: 1 0 288px;
+}
+
+.feature__text {
+    font-size: 16px;
+    line-height: 160%;
+}
+
+.feature__icon {
+    margin-bottom: 20px;
+}

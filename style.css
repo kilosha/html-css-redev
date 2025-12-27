@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+}
+
+.container__header {
+    position: sticky;
+    height: 100px;
+    display: flex;
+    flex-direction: row-reverse;
+    border: 2px solid pink;
+    top: 0;
+    z-index: 100;
+}
+
+.container__image-wrapper {
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.container__image-wrapper::before {
+    content: "";
+    background-color: rgba(0, 0, 0, 0.32);
+    position: absolute;
+    inset: 0;
+}
+
+.container__image {
+    width: 400px;
+    /*  display: block; чтобы убрать отступ под картинкой, который добавляет 4px лишних и из-за этого псевдоэлемент больше картинки */
+    display: block;
+}
+
+.container__button {
+    padding: 10px;
+    background-color: pink;
+    border: none;
+    border-radius: 10%;
+    margin: 30px;
+}
+
+.button_top {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+}
+
+.content {
+    height: 200vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

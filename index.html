@@ -1,14 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="./style.css" />
+        <title>Document</title>
+    </head>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
+    <body>
+        <div class="content">
+            <p class="content__text">Много текста...</p>
+        </div>
+        <div class="container"></div>
+        <img src="./assets/1.jpg" alt="Girl with elephant" loading="lazy" />
 
-<body>
+        <picture>
+            <source media="(min-width: 1200px)" srcset="./assets/3_large.jpg" />
+            <source media="(min-width: 768px)" srcset="./assets/3_medium.jpg" />
+            <img src="./assets/3_small.jpg" alt="Mountains" loading="lazy" />
+        </picture>
 
-</body>
-
+        <figure>
+            <img src="./assets/4.jpg" alt="Остров Бали" loading="lazy" />
+            <figcaption>
+                Девушка на фоне острова Келинг Кинг, Нуса Пенида, Бали. Фото:
+                Иван Иванов
+            </figcaption>
+        </figure>
+    </body>
 </html>

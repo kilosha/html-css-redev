@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: darkgray;
+    color: #1C1C1C;
+    font-family: "Roboto", sans-serif;
+}
+
+.forms {
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+
+
+/* Форма 1*/
+
+.modal {
+    display: none;
+    width: 480px;
+    height: 600px;
+    background-color: #FFFFFF;
+    padding: 34px 32px;
+}
+
+.modal__title {
+    margin-bottom: 50px;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 28px;
+}
+
+.modal__filter-name {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 19px;
+    text-transform: uppercase;
+}
+
+.modal__label {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.modal__groups {
+    margin-top: 20px;
+}
+
+.modal__groups--radio {
+    display: flex;
+    gap: 35px;
+}
+
+.modal__groups--checkbox {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    display: none;
+}
+
+.modal__custom-radio {
+    width: 26px;
+    background: #FFFFFF;
+    height: 26px;
+    border: 2px solid #D4D4D4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal__custom-radio::before {
+    content: '';
+    opacity: 0;
+    display: inline-block;
+    border-radius: 50%;
+    width: 14px;
+    height: 14px;
+    background-color: #463998;
+}
+
+.modal__radio:checked+.modal__label .modal__custom-radio {
+    border-color: #463998;
+
+}
+
+/*если выбран элемент radio*/
+.modal__radio:checked+.modal__label .modal__custom-radio::before {
+    opacity: 1;
+}
+
+
+.modal__label:hover {
+    .modal__custom-checkbox {
+        border-color: #463998;
+    }
+
+    .modal__custom-radio {
+        border-color: #463998;
+    }
+}
+
+.modal__custom-checkbox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    background: #FFFFFF;
+    border: 2px solid #D4D4D4;
+    border-radius: 50%;
+
+    svg {
+        opacity: 0;
+    }
+}
+
+/*если выбран элемент checkbox:*/
+.modal__checkbox:checked+.modal__label .modal__custom-checkbox {
+    background: #463998;
+    border-color: #463998;
+
+    svg {
+        opacity: 1;
+    }
+}
+
+.modal__filters {
+    display: flex;
+    flex-direction: column;
+    gap: 30.5px;
+}
+
+
+
+/* Форма 2*/
+
+.review-form {
+    width: 544px;
+    height: 624px;
+    border-radius: 30px;
+    background-color: #FFFFFF;
+    padding: 52px 40px;
+}
+
+.review-form__button {
+    background-color: #EC1C24;
+    padding: 10px 54px;
+    text-transform: uppercase;
+    width: 220px;
+    height: 40px;
+    color: #FFFFFF;
+    border-radius: 30px;
+}
